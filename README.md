@@ -8,9 +8,9 @@ I am a dedicated engineering student with a strong foundation in computer scienc
 
 ## 💼 Academic Background
 
-- **Institution:** IIITDM Kanchipuram
-- **Degree:** Bachelor of Technology (B.Tech)
-- **Specialization:** Electronics and Communication Engineering (ECE)
+- **Institution:** MSc Physics 
+- **Degree:** B E CS + MSc Physics 
+- **Specialization:** CS n finance 
 - **Status:** Currently Pursuing
 
 ## 🛠️ Technical Skills
