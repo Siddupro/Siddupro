@@ -1,6 +1,6 @@
 # Welcome to My GitHub Profile
 
-I am a Bachelor of Technology student in Electronics and Communication Engineering at IIITDM Kanchipuram, passionate about software development and embedded systems. This repository serves as a showcase of my academic projects, learning journey, and technical endeavors.
+I am pursuing msc physics at bits hyderabad, passionate about physics, computer science, software development and embedded systems. This repository serves as a showcase of my academic projects, learning journey, and technical endeavors.
 
 ## 👨‍🎓 About Me
 
